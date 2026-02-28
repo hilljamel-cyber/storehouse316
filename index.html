@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Storehouse316 — Residential Painting & Cleaning</title>
+  <meta name="description" content="Storehouse316 provides residential painting, cleaning, power washing, and textured ceiling services. For the community, by the community." />
+  <link rel="stylesheet" href="styles.css?v=4" />
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="#top">
+        <div class="brand__logo">
+          <img src="img/logo.png" alt="Storehouse316 logo" />
+        </div>
+        <div class="brand__text">
+          <strong>Storehouse316</strong>
+          <span>For the community, by the community</span>
+        </div>
+      </a>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#services">Services</a>
+        <a href="#photos">Photos</a>
+        <a href="#process">Process</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#quote">Quote</a>
+      </nav>
+
+      <button class="menuBtn" id="menuBtn" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobileNav container" id="mobileNav">
+      <a href="#services">Services</a>
+      <a href="#photos">Photos</a>
+      <a href="#process">Process</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#quote">Quote</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main id="top" class="hero">
+    <div class="container hero__grid">
+
+      <section class="hero__left">
+        <div class="pill">Precision prep • Clean finishes • Results you can feel</div>
+
+        <h1>Make your home feel brand-new — without the stress.</h1>
+
+        <p class="lead">
+          Storehouse316 delivers premium residential painting and detailed cleaning.
+          We show up prepared, protect your home, and leave it looking better than you imagined.
+        </p>
+
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="#quote">Get a Quote</a>
+          <a class="btn btn--ghost" href="#services">View Services</a>
+        </div>
+
+        <div class="hero__trust">
+          <div class="trustItem">
+            <strong>Transparent pricing</strong>
+            <span>No surprises. Clear scope.</span>
+          </div>
+          <div class="trustItem">
+            <strong>Clean, respectful crews</strong>
+            <span>Shoe covers, drop cloths.</span>
+          </div>
+          <div class="trustItem">
+            <strong>Residential focus</strong>
+            <span>Walls, trim, kitchens, baths.</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Quote Card -->
+      <aside class="hero__card" id="quote">
+        <div class="heroCard__top">
+          <h2>Request a Quote</h2>
+          <p>Tell us what you need — we’ll reply quickly.</p>
+        </div>
+
+        <form id="quoteForm" class="form">
+          <div class="grid2">
+            <div>
+              <label for="name">Name *</label>
+              <input id="name" name="name" type="text" required />
+            </div>
+            <div>
+              <label for="email">Email *</label>
+              <input id="email" name="email" type="email" required />
+            </div>
+          </div>
+
+          <div class="grid2">
+            <div>
+              <label for="phone">Phone</label>
+              <input id="phone" name="phone" type="tel" />
+            </div>
+            <div>
+              <label for="service">Service *</label>
+              <select id="service" name="service" required>
+                <option value="">Select…</option>
+                <option>Painting</option>
+                <option>Cleaning</option>
+                <option>Power Washing</option>
+                <option>Textured Ceilings</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="grid2">
+            <div>
+              <label for="location">Location *</label>
+              <select id="location" name="location" required>
+                <option value="">Select…</option>
+                <option>Pooler</option>
+                <option>Savannah</option>
+                <option>Hinesville</option>
+                <option>Statesboro</option>
+                <option>Beaufort</option>
+                <option>Bluffton</option>
+              </select>
+            </div>
+            <div>
+              <label for="sqft">Square ft of project *</label>
+              <input id="sqft" name="sqft" type="number" min="1" placeholder="Example: 1200" required />
+            </div>
+          </div>
+
+          <div class="grid2">
+            <div>
+              <label for="deadline">Deadline</label>
+              <input id="deadline" name="deadline" type="date" />
+            </div>
+            <div>
+              <label for="budget">Budget range (optional)</label>
+              <select id="budget" name="budget">
+                <option value="">Select…</option>
+                <option value="Value">Value</option>
+                <option value="Standard">Standard</option>
+                <option value="Premium">Premium</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" required placeholder="Example: 3 bedrooms + hallway, repaint walls and trim."></textarea>
+          </div>
+
+          <label class="checkbox">
+            <input id="consent" type="checkbox" />
+            <span>We can take before/after photos (no personal items shown).</span>
+          </label>
+
+          <div class="finePrint" id="estimatePreview">
+            <strong>Instant estimate preview</strong><br />
+            <span class="muted">Choose a service + enter square feet.</span>
+          </div>
+
+          <button id="submitBtn" class="btn btn--primary btn--full" type="submit">Send Request</button>
+
+          <div id="formStatus" class="formStatus" aria-live="polite"></div>
+        </form>
+      </aside>
+
+    </div>
+  </main>
+
+  <!-- Services -->
+  <section class="section section--muted" id="services">
+    <div class="container">
+      <div class="sectionHead">
+        <h2>Services</h2>
+        <p>Residential focused. Clean edges. Strong prep. Clear communication.</p>
+      </div>
+
+      <div class="cards">
+        <div class="card">
+          <h3>Interior Painting</h3>
+          <p>Walls, trim, doors, ceilings, and full repaints.</p>
+          <ul>
+            <li>Protection-first prep</li>
+            <li>Sharp cut lines</li>
+            <li>Clean, even finishes</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Deep Cleaning</h3>
+          <p>Move-in/move-out, maintenance, and detail cleaning.</p>
+          <ul>
+            <li>Kitchens & bathrooms</li>
+            <li>Before/after photos</li>
+            <li>Respectful crews</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Power Washing + Texture</h3>
+          <p>Exterior refresh + repairs that restore the feel of home.</p>
+          <ul>
+            <li>Driveways & siding</li>
+            <li>Textured ceiling repairs</li>
+            <li>Clean-up included</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Photos (NOT gallery strip) -->
+  <section class="section" id="photos">
+    <div class="container">
+      <div class="sectionHead">
+        <h2>Photos</h2>
+        <p>Real visuals, clean presentation. We’ll keep upgrading these as your portfolio grows.</p>
+      </div>
+
+      <div class="photoGrid">
+        <div class="photoCard">
+          <img src="img/interior.jpg" alt="Interior painting example" loading="lazy" />
+          <div class="cap">Interior Painting</div>
+        </div>
+        <div class="photoCard">
+          <img src="img/cleaning.jpg" alt="Cleaning example" loading="lazy" />
+          <div class="cap">Deep Cleaning</div>
+        </div>
+        <div class="photoCard">
+          <img src="img/powerwash.jpg" alt="Power washing example" loading="lazy" />
+          <div class="cap">Power Washing</div>
+        </div>
+        <div class="photoCard">
+          <img src="img/ceiling.jpg" alt="Textured ceiling work" loading="lazy" />
+          <div class="cap">Textured Ceilings</div>
+        </div>
+        <div class="photoCard">
+          <img src="img/beforeafter.jpg" alt="Before and after result" loading="lazy" />
+          <div class="cap">Before & After</div>
+        </div>
+        <div class="photoCard">
+          <img src="img/accent.jpg" alt="Accent wall example" loading="lazy" />
+          <div class="cap">Accent Work</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section class="section section--muted" id="process">
+    <div class="container">
+      <div class="sectionHead">
+        <h2>Process</h2>
+        <p>Simple. Clean. Reliable.</p>
+      </div>
+
+      <ol class="steps">
+        <li>
+          <strong>1) Walkthrough</strong>
+          <span>We confirm rooms, surfaces, and expectations.</span>
+        </li>
+        <li>
+          <strong>2) Protect + Prep</strong>
+          <span>Cover floors, tape edges, repair what’s needed.</span>
+        </li>
+        <li>
+          <strong>3) Finish + Cleanup</strong>
+          <span>Final check, photos (optional), clean exit.</span>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="section" id="reviews">
+    <div class="container">
+      <div class="sectionHead">
+        <h2>Reviews</h2>
+        <p>We build trust through results and respect.</p>
+      </div>
+
+      <div class="quotes">
+        <blockquote class="quote">
+          <p>“On time, clean edges, and the place looked brand new.”</p>
+          <footer>— Residential client</footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“They protected everything and cleaned up like they were never there.”</p>
+          <footer>— Homeowner</footer>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“Fast communication. Strong work. No drama.”</p>
+          <footer>— Repeat customer</footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="muted">©️ <span id="year"></span> Storehouse316. For the community, by the community.</div>
+      <div class="footer__links">
+        <a href="#quote">Get a Quote</a>
+        <a href="#services">Services</a>
+        <a href="#photos">Photos</a>
+        <a href="#process">Process</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js?v=6"></script>
+</body>
+</html>
